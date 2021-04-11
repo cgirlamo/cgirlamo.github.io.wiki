@@ -1,1 +1,1 @@
-cc
+![](https://raw.githubusercontent.com/cgirlamo/cgirlamo.github.io/main/pics/Girlamo-Chris-Exercise-3.png)
