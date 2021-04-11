@@ -1,1 +1,5 @@
-# Welcome to the GEOG485L_FinalProject wiki!
+[Registration Sequence Diagram]
+
+[Login Sequence Diagram]
+
+[Food Search Sequence Diagram]
