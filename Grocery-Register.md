@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/cgirlamo/cgirlamo.github.io/main/Use-Cases/Grocery/Register.png)
