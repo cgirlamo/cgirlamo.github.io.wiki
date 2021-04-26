@@ -8,7 +8,7 @@
 
 [Foodie Join Groups](https://github.com/cgirlamo/cgirlamo.github.io/wiki/Join-Groups)
 
-[Foodie Post]()
+[Foodie Post](https://github.com/cgirlamo/cgirlamo.github.io/wiki/Foodie-Post)
 
 [Foodie Register]()
 
