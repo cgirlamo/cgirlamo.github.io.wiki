@@ -16,7 +16,7 @@
 
 [Grocery Take Payment]()
 
-[Grocery Register]()
+[Grocery Register](https://github.com/cgirlamo/cgirlamo.github.io/wiki/Grocery-Register)
 
 [Grocery Manager Message](https://github.com/cgirlamo/cgirlamo.github.io/wiki/Grocery-Message-Manager)
 
