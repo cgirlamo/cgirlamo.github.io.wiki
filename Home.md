@@ -6,7 +6,7 @@
 
 [Foodie Follow Request](https://github.com/cgirlamo/cgirlamo.github.io/wiki/Follow-Request)
 
-[Foodie Join Groups]()
+[Foodie Join Groups](https://github.com/cgirlamo/cgirlamo.github.io/wiki/Join-Groups)
 
 [Foodie Post]()
 
