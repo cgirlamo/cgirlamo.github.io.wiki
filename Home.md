@@ -3,3 +3,23 @@
 [Login Sequence Diagram](https://github.com/cgirlamo/cgirlamo.github.io/wiki/Login-Sequence-Diagram)
 
 [Food Search Sequence Diagram](https://github.com/cgirlamo/cgirlamo.github.io/wiki/Food-Search-Sequence-Diagram)
+
+[Foodie Follow Request]()
+
+[Foodie Join Groups]()
+
+[Foodie Post]()
+
+[Foodie Register]()
+
+[Foodie Search]()
+
+[Grocery Take Payment]()
+
+[Grocery Register]()
+
+[Grocery Manager Message]()
+
+[Grocery Shopping]()
+
+
