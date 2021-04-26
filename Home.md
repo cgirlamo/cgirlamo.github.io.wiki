@@ -10,7 +10,7 @@
 
 [Foodie Post](https://github.com/cgirlamo/cgirlamo.github.io/wiki/Foodie-Post)
 
-[Foodie Register]()
+[Foodie Register](https://github.com/cgirlamo/cgirlamo.github.io/wiki/Foodie-Regsiter)
 
 [Foodie Search]()
 
