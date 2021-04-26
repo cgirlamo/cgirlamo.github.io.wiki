@@ -1,1 +1,1 @@
-[](https://raw.githubusercontent.com/cgirlamo/cgirlamo.github.io/main/Use-Cases/Foodie/Follow%20Request.png)
+![](https://raw.githubusercontent.com/cgirlamo/cgirlamo.github.io/main/Use-Cases/Foodie/Follow%20Request.png)
