@@ -14,7 +14,7 @@
 
 [Foodie/Grocery Search](https://github.com/cgirlamo/cgirlamo.github.io/wiki/Foodie-Search)
 
-[Grocery Take Payment]()
+[Grocery Take Payment](https://github.com/cgirlamo/cgirlamo.github.io/wiki/Grocery-Shopping)
 
 [Grocery Register](https://github.com/cgirlamo/cgirlamo.github.io/wiki/Grocery-Register)
 
