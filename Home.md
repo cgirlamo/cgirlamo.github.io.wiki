@@ -14,12 +14,12 @@
 
 [Foodie/Grocery Search](https://github.com/cgirlamo/cgirlamo.github.io/wiki/Foodie-Search)
 
-[Grocery Take Payment](https://github.com/cgirlamo/cgirlamo.github.io/wiki/Grocery-Shopping)
+[Grocery Take Payment](https://github.com/cgirlamo/cgirlamo.github.io/wiki/Grocery-Take-Payment)
 
 [Grocery Register](https://github.com/cgirlamo/cgirlamo.github.io/wiki/Grocery-Register)
 
 [Grocery Manager Message](https://github.com/cgirlamo/cgirlamo.github.io/wiki/Grocery-Message-Manager)
 
-[Grocery Shopping]()
+[Grocery Shopping](https://github.com/cgirlamo/cgirlamo.github.io/wiki/Grocery-Shopping)
 
 
