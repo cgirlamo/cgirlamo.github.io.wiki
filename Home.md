@@ -4,7 +4,7 @@
 
 [Food Search Sequence Diagram](https://github.com/cgirlamo/cgirlamo.github.io/wiki/Food-Search-Sequence-Diagram)
 
-[Foodie Follow Request]()
+[Foodie Follow Request](https://github.com/cgirlamo/cgirlamo.github.io/wiki/Follow-Request)
 
 [Foodie Join Groups]()
 
