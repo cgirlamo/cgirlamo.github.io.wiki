@@ -18,7 +18,7 @@
 
 [Grocery Register]()
 
-[Grocery Manager Message]()
+[Grocery Manager Message](https://github.com/cgirlamo/cgirlamo.github.io/wiki/Grocery-Message-Manager)
 
 [Grocery Shopping]()
 
